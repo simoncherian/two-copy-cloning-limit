@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it with the data below."
+title: "Exact upper limit 0.574850656971 for the two-copy quantum cloning game"
+type: software
+authors:
+  - family-names: "Kollenore"
+    given-names: "Simon Cherian"
+repository-code: "https://github.com/simoncherian/two-copy-cloning-limit"
+license: MIT
+date-released: 2026-12-31
